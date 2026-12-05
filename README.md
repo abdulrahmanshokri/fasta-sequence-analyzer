@@ -129,7 +129,7 @@ The exact values depend on the sequences in the input FASTA file.
 
 ## Screenshot
 
-screenshots/terminal_output.png
+![Terminal output showing the FASTA sequence analysis](screenshots/terminal_output.png)
 
 ## CSV Output
 
