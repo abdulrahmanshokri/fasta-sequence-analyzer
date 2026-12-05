@@ -1,0 +1,5 @@
+sequence_name,length_bp,gc_content_percent,n_count,invalid_bases,reverse_complement
+human_gene_fragment,46,56.52,0,,CGATCGTACGATCGATCGATCCGCCGCTAGCTAGCTACGTACGCAT
+mouse_gene_fragment,45,48.89,0,,TAGCTACGATCGATCGGCCATATATAACGCGCGCTTAATGGGCAT
+bacterial_sequence,42,47.62,3,,CTATTTGGGCCCAAANNNCCCGGGTTTAAACCCGGGTTTCAT
+short_sequence,12,50.00,0,,GCATGCATGCAT
