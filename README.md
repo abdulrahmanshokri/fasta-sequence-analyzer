@@ -108,18 +108,40 @@ Input file: data/example_sequences.fasta
 Sequence Statistics
 ============================================================
 Sequence name: human_gene_fragment
-Length: 49 bp
-GC content: 55.10%
+Length: 46 bp
+GC content: 56.52%
 Ambiguous bases (N): 0
 Sequence validation: Valid DNA sequence
+Reverse complement: CGATCGTACGATCGATCGATCCGCCGCTAGCTAGCTACGTACGCAT
+------------------------------------------------------------
+Sequence name: mouse_gene_fragment
+Length: 45 bp
+GC content: 48.89%
+Ambiguous bases (N): 0
+Sequence validation: Valid DNA sequence
+Reverse complement: TAGCTACGATCGATCGGCCATATATAACGCGCGCTTAATGGGCAT
+------------------------------------------------------------
+Sequence name: bacterial_sequence
+Length: 42 bp
+GC content: 47.62%
+Ambiguous bases (N): 3
+Sequence validation: Valid DNA sequence
+Reverse complement: CTATTTGGGCCCAAANNNCCCGGGTTTAAACCCGGGTTTCAT
+------------------------------------------------------------
+Sequence name: short_sequence
+Length: 12 bp
+GC content: 50.00%
+Ambiguous bases (N): 0
+Sequence validation: Valid DNA sequence
+Reverse complement: GCATGCATGCAT
 ------------------------------------------------------------
 
 File Summary
 ============================================================
 Total sequences: 4
-Total bases: 153 bp
-Average sequence length: 38.25 bp
-Longest sequence: human_gene_fragment (49 bp)
+Total bases: 145 bp
+Average sequence length: 36.25 bp
+Longest sequence: human_gene_fragment (46 bp)
 Shortest sequence: short_sequence (12 bp)
 
 Results saved to: results/sequence_summary.csv
